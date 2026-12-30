@@ -19,6 +19,7 @@ public class ThreadLifeCycle {
         catch (InterruptedException e) {
             System.out.println(t1.getState());
         }
+
         System.out.println(t1.getState());
     }
 }
